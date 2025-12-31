@@ -1,0 +1,23 @@
+const ROLE_IMAGES = {
+  1: "https://ibb.co/20gzsgkZ",
+  2: "https://ibb.co/nV8xFpv",
+  3: "https://ibb.co/1fftB23G",
+  4: "https://ibb.co/ynhSqr2Y",
+  5: "https://ibb.co/WpGWBp1t",
+  6: "https://ibb.co/j9NB3q6V",
+  7: "https://ibb.co/SzTCmQS",
+  8: "https://ibb.co/Cp0NvV70",
+  9: "https://ibb.co/WWMPRmM0",
+  10: "https://ibb.co/LzgS3p8V",
+  11: "https://ibb.co/fzc5bWZM",
+  12: "https://ibb.co/B5RkkBqD",
+  13: "https://ibb.co/svt3RLpp",
+  14: "https://ibb.co/V0gvxfzS",
+  15: "https://ibb.co/276XCFdW",
+  16: "https://ibb.co/ksWvGhDC",
+  17: "https://ibb.co/y7yxmWY",
+  18: "https://ibb.co/Ldb9Y2Wk",
+  19: "https://ibb.co/TDbdmHnQ",
+  20: "https://ibb.co/HDZwV16k",
+};
+module.exports = { ROLE_IMAGES };
